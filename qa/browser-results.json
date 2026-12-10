@@ -1,0 +1,106 @@
+{
+  "browser": "Chrome / Chromium via Playwright",
+  "cases": [
+    {
+      "scenario": "Onboarding, Home totals, logos, and fixed navigation",
+      "result": "passed"
+    },
+    {
+      "scenario": "G1 add Exxen, preserve unknown date, update counts, prevent duplicate",
+      "result": "passed"
+    },
+    {
+      "scenario": "G2 YouTube cancellation instructions and saved reminder",
+      "result": "passed"
+    },
+    {
+      "scenario": "G3 checklist, sheet dismissal, and recorded card transfers",
+      "result": "passed"
+    },
+    {
+      "scenario": "G4 manual checking, difference entry, missing payment, and persistence",
+      "result": "passed"
+    },
+    {
+      "scenario": "G4 automatic sample with a self-paid share, unsupported file, inline edit, and safe import",
+      "result": "passed"
+    },
+    {
+      "scenario": "G4 unsupported month and card context",
+      "result": "passed"
+    },
+    {
+      "scenario": "G5 edit channel directly, alternative channel list, persistence",
+      "result": "passed"
+    },
+    {
+      "scenario": "Notifications, shared details, scroll, and inherited settings",
+      "result": "passed"
+    },
+    {
+      "scenario": "Lock screen at the main URL, Skip, and full-width mobile shell",
+      "result": "passed"
+    },
+    {
+      "scenario": "Centered 390 px desktop shell",
+      "result": "passed"
+    },
+    {
+      "scenario": "Form controls, billing normalization, and small viewport",
+      "result": "passed"
+    },
+    {
+      "scenario": "Partial transfer, context-aware statement setup, and card subflows",
+      "result": "passed"
+    },
+    {
+      "scenario": "Cancellation guides follow the billed channel and shared Netflix ownership",
+      "result": "passed"
+    },
+    {
+      "scenario": "Production build loads and runs without development reset",
+      "result": "passed"
+    },
+    {
+      "scenario": "Shared payer, filters, personal totals, and full statement charges",
+      "result": "passed"
+    },
+    {
+      "scenario": "Take over Netflix payment using the existing checklist",
+      "result": "passed"
+    },
+    {
+      "scenario": "Card A, Papara, and App Store management reuse the migration checklist",
+      "result": "passed"
+    },
+    {
+      "scenario": "Cancel and confirm deletion, remove reminders and statement rows, refresh totals",
+      "result": "passed"
+    },
+    {
+      "scenario": "Add and persist payment methods and purchase channels across every selector",
+      "result": "passed"
+    },
+    {
+      "scenario": "30 px catalog action spacing and navigation to all shared subscriptions",
+      "result": "passed"
+    },
+    {
+      "scenario": "Optional fields, specific sharing validation, and separate charges across billing frequencies",
+      "result": "passed"
+    },
+    {
+      "scenario": "Dropdowns stay within scroll and application bounds at 1024 px",
+      "result": "passed"
+    },
+    {
+      "scenario": "Dropdowns stay within scroll and application bounds at 320 px",
+      "result": "passed"
+    },
+    {
+      "scenario": "Migrate v1 data and preserve legacy self-paid shared records with a missing method",
+      "result": "passed"
+    }
+  ],
+  "errors": []
+}

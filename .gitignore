@@ -1,0 +1,48 @@
+# Dependencies, generated output and test artifacts
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+/qa/screenshots/
+/qa/comparisons/
+
+# Local design materials and backups
+/references/
+/qa/references/
+/qa/figma-specs.json
+/.submission-backup/
+*.zip
+*.bundle
+
+# Local caches and temporary files
+.npm-cache/
+.cache/
+.vite/
+__pycache__/
+*.tsbuildinfo
+*.py[cod]
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+*.local
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+secrets.json
